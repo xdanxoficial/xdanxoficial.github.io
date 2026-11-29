@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-11-28T20:46:53Z",
+ "actualizado": "2026-11-29T01:54:24Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -11,9 +11,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/ytc/AIdro_lUzYRkp9_RYmx2aLvmCuGtYfHqPM1HpNuud_M5dl_JXGM=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/0nkxkVC4R9FHloHovqVUyfj5G9TP-YZ2u6UIyqrZdl8cSzL2_WNIpDQupRHttI1Wd8Gw3CdcAKE=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
    "suscriptores": 646000,
-   "total_videos": 261,
+   "total_videos": 262,
    "url": "https://www.youtube.com/@xdanx1",
    "ultimos": [
+    {
+     "id": "95DRfncXXVo",
+     "titulo": "La Peor Campaña del Gobierno que Costó 12O MILLONES",
+     "publicado": "2026-11-29T01:20:08Z",
+     "segundos": 957,
+     "miniatura": "https://i.ytimg.com/vi/95DRfncXXVo/maxresdefault.jpg",
+     "canal": "xdanx"
+    },
     {
      "id": "ivHWEbaMrcg",
      "titulo": "Las Batallas de AURA llegaron Demasiado Lejos",
@@ -37,14 +45,6 @@ window.DATOS = {
      "segundos": 954,
      "miniatura": "https://i.ytimg.com/vi/vogSxNLcMcs/maxresdefault.jpg",
      "canal": "xdanx"
-    },
-    {
-     "id": "If78rWFDXmY",
-     "titulo": "La Madre Sucia que Romantiza la Pobreza en Tiktok",
-     "publicado": "2026-06-27T01:21:18Z",
-     "segundos": 1268,
-     "miniatura": "https://i.ytimg.com/vi/If78rWFDXmY/maxresdefault.jpg",
-     "canal": "xdanx"
     }
    ]
   },
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 134000,
-   "total_videos": 362,
+   "total_videos": 363,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "WAO9gZtUaE4",
+     "titulo": "3 Metros Sobre el Cielo es lo Más Cringe del Cine",
+     "publicado": "2026-11-28T23:31:26Z",
+     "segundos": 2293,
+     "miniatura": "https://i.ytimg.com/vi/WAO9gZtUaE4/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "I7dr3izwU10",
      "titulo": "La Trágica Caída de Brayan Soto",
@@ -82,14 +90,6 @@ window.DATOS = {
      "publicado": "2026-11-25T22:30:16Z",
      "segundos": 1871,
      "miniatura": "https://i.ytimg.com/vi/M9-Jbb793WY/maxresdefault.jpg",
-     "canal": "danx"
-    },
-    {
-     "id": "LvCr1GcbH8A",
-     "titulo": "EL STREAMER CAZA PDF que Terminó PRESO",
-     "publicado": "2026-11-24T22:24:32Z",
-     "segundos": 1703,
-     "miniatura": "https://i.ytimg.com/vi/LvCr1GcbH8A/maxresdefault.jpg",
      "canal": "danx"
     }
    ]
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 4750,
+   "suscriptores": 4760,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -164,6 +164,24 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "95DRfncXXVo",
+   "titulo": "La Peor Campaña del Gobierno que Costó 12O MILLONES",
+   "publicado": "2026-11-29T01:20:08Z",
+   "segundos": 957,
+   "miniatura": "https://i.ytimg.com/vi/95DRfncXXVo/maxresdefault.jpg",
+   "canal": "xdanx",
+   "esta_semana": true
+  },
+  {
+   "id": "WAO9gZtUaE4",
+   "titulo": "3 Metros Sobre el Cielo es lo Más Cringe del Cine",
+   "publicado": "2026-11-28T23:31:26Z",
+   "segundos": 2293,
+   "miniatura": "https://i.ytimg.com/vi/WAO9gZtUaE4/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "I7dr3izwU10",
    "titulo": "La Trágica Caída de Brayan Soto",
@@ -206,15 +224,6 @@ window.DATOS = {
    "publicado": "2026-11-23T22:07:43Z",
    "segundos": 6894,
    "miniatura": "https://i.ytimg.com/vi/Fxb9gE_uZaQ/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "dWyJBDl5pTU",
-   "titulo": "El Perturbador Caso de Mente Enferma",
-   "publicado": "2026-11-21T22:30:30Z",
-   "segundos": 5592,
-   "miniatura": "https://i.ytimg.com/vi/dWyJBDl5pTU/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
