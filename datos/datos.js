@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-11-30T10:20:40Z",
+ "actualizado": "2026-11-30T23:34:03Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -10,7 +10,7 @@ window.DATOS = {
    "descripcion": "Se supone que este es un canal \"\"Gracioso\"\"",
    "foto": "https://yt3.ggpht.com/ytc/AIdro_lUzYRkp9_RYmx2aLvmCuGtYfHqPM1HpNuud_M5dl_JXGM=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/0nkxkVC4R9FHloHovqVUyfj5G9TP-YZ2u6UIyqrZdl8cSzL2_WNIpDQupRHttI1Wd8Gw3CdcAKE=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
-   "suscriptores": 646000,
+   "suscriptores": 647000,
    "total_videos": 262,
    "url": "https://www.youtube.com/@xdanx1",
    "ultimos": [
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 134000,
-   "total_videos": 364,
+   "total_videos": 365,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "FCJFK14SGTA",
+     "titulo": "La Caída de Alexby es Peor de lo que Pensé",
+     "publicado": "2026-11-30T22:08:52Z",
+     "segundos": 2726,
+     "miniatura": "https://i.ytimg.com/vi/FCJFK14SGTA/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "Id1JKrCDNhg",
      "titulo": "¿Cuánto Durarías Vivo en la Prehistoria? *reacción xDanx*",
@@ -83,14 +91,6 @@ window.DATOS = {
      "segundos": 2162,
      "miniatura": "https://i.ytimg.com/vi/I7dr3izwU10/maxresdefault.jpg",
      "canal": "danx"
-    },
-    {
-     "id": "RMKa8B42acI",
-     "titulo": "Karely Ruiz es Peor de lo que Imaginé",
-     "publicado": "2026-11-26T23:03:28Z",
-     "segundos": 1364,
-     "miniatura": "https://i.ytimg.com/vi/RMKa8B42acI/maxresdefault.jpg",
-     "canal": "danx"
     }
    ]
   },
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8210,
+   "suscriptores": 8220,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 4790,
+   "suscriptores": 4800,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "FCJFK14SGTA",
+   "titulo": "La Caída de Alexby es Peor de lo que Pensé",
+   "publicado": "2026-11-30T22:08:52Z",
+   "segundos": 2726,
+   "miniatura": "https://i.ytimg.com/vi/FCJFK14SGTA/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "Id1JKrCDNhg",
    "titulo": "¿Cuánto Durarías Vivo en la Prehistoria? *reacción xDanx*",
@@ -224,15 +233,6 @@ window.DATOS = {
    "publicado": "2026-11-24T22:24:32Z",
    "segundos": 1703,
    "miniatura": "https://i.ytimg.com/vi/LvCr1GcbH8A/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "Fxb9gE_uZaQ",
-   "titulo": "La Historia de Yao Cabrera es Peor de lo que Imaginé",
-   "publicado": "2026-11-23T22:07:43Z",
-   "segundos": 6894,
-   "miniatura": "https://i.ytimg.com/vi/Fxb9gE_uZaQ/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
