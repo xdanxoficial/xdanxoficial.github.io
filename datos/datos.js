@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-11-29T18:37:19Z",
+ "actualizado": "2026-11-30T01:09:55Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 134000,
-   "total_videos": 363,
+   "total_videos": 364,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "Id1JKrCDNhg",
+     "titulo": "¿Cuánto Durarías Vivo en la Prehistoria? *reacción xDanx*",
+     "publicado": "2026-11-29T23:05:09Z",
+     "segundos": 1985,
+     "miniatura": "https://i.ytimg.com/vi/Id1JKrCDNhg/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "WAO9gZtUaE4",
      "titulo": "3 Metros Sobre el Cielo es lo Más Cringe del Cine",
@@ -82,14 +90,6 @@ window.DATOS = {
      "publicado": "2026-11-26T23:03:28Z",
      "segundos": 1364,
      "miniatura": "https://i.ytimg.com/vi/RMKa8B42acI/maxresdefault.jpg",
-     "canal": "danx"
-    },
-    {
-     "id": "M9-Jbb793WY",
-     "titulo": "Le Hizo una FUNA FALSA a Biología Desde Cero y Quedó EXPUESTO",
-     "publicado": "2026-11-25T22:30:16Z",
-     "segundos": 1871,
-     "miniatura": "https://i.ytimg.com/vi/M9-Jbb793WY/maxresdefault.jpg",
      "canal": "danx"
     }
    ]
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "Id1JKrCDNhg",
+   "titulo": "¿Cuánto Durarías Vivo en la Prehistoria? *reacción xDanx*",
+   "publicado": "2026-11-29T23:05:09Z",
+   "segundos": 1985,
+   "miniatura": "https://i.ytimg.com/vi/Id1JKrCDNhg/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "95DRfncXXVo",
    "titulo": "La Peor Campaña del Gobierno que Costó 12O MILLONES",
