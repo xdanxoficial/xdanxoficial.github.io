@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-01T14:49:58Z",
+ "actualizado": "2026-12-02T12:56:59Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8230,
+   "suscriptores": 8250,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 4810,
+   "suscriptores": 4820,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -224,15 +224,6 @@ window.DATOS = {
    "publicado": "2026-11-25T22:30:16Z",
    "segundos": 1871,
    "miniatura": "https://i.ytimg.com/vi/M9-Jbb793WY/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "LvCr1GcbH8A",
-   "titulo": "EL STREAMER CAZA PDF que Terminó PRESO",
-   "publicado": "2026-11-24T22:24:32Z",
-   "segundos": 1703,
-   "miniatura": "https://i.ytimg.com/vi/LvCr1GcbH8A/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
