@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-02T12:56:59Z",
+ "actualizado": "2026-12-03T15:45:24Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 134000,
-   "total_videos": 365,
+   "total_videos": 366,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "WEB2N6xJNkw",
+     "titulo": "La Oscura Historia Detrás de los Videos Shockeantes de Internet",
+     "publicado": "2026-12-02T21:58:40Z",
+     "segundos": 2215,
+     "miniatura": "https://i.ytimg.com/vi/WEB2N6xJNkw/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "FCJFK14SGTA",
      "titulo": "La Caída de Alexby es Peor de lo que Pensé",
@@ -83,14 +91,6 @@ window.DATOS = {
      "segundos": 2293,
      "miniatura": "https://i.ytimg.com/vi/WAO9gZtUaE4/maxresdefault.jpg",
      "canal": "danx"
-    },
-    {
-     "id": "I7dr3izwU10",
-     "titulo": "La Trágica Caída de Brayan Soto",
-     "publicado": "2026-11-27T22:40:38Z",
-     "segundos": 2162,
-     "miniatura": "https://i.ytimg.com/vi/I7dr3izwU10/maxresdefault.jpg",
-     "canal": "danx"
     }
    ]
   },
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8250,
+   "suscriptores": 8270,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 4820,
+   "suscriptores": 4850,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "WEB2N6xJNkw",
+   "titulo": "La Oscura Historia Detrás de los Videos Shockeantes de Internet",
+   "publicado": "2026-12-02T21:58:40Z",
+   "segundos": 2215,
+   "miniatura": "https://i.ytimg.com/vi/WEB2N6xJNkw/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "FCJFK14SGTA",
    "titulo": "La Caída de Alexby es Peor de lo que Pensé",
@@ -215,15 +224,6 @@ window.DATOS = {
    "publicado": "2026-11-26T23:03:28Z",
    "segundos": 1364,
    "miniatura": "https://i.ytimg.com/vi/RMKa8B42acI/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "M9-Jbb793WY",
-   "titulo": "Le Hizo una FUNA FALSA a Biología Desde Cero y Quedó EXPUESTO",
-   "publicado": "2026-11-25T22:30:16Z",
-   "segundos": 1871,
-   "miniatura": "https://i.ytimg.com/vi/M9-Jbb793WY/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
