@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-03T15:45:24Z",
+ "actualizado": "2026-12-04T08:53:34Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8270,
+   "suscriptores": 8280,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 4850,
+   "suscriptores": 4860,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -215,15 +215,6 @@ window.DATOS = {
    "publicado": "2026-11-27T22:40:38Z",
    "segundos": 2162,
    "miniatura": "https://i.ytimg.com/vi/I7dr3izwU10/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "RMKa8B42acI",
-   "titulo": "Karely Ruiz es Peor de lo que Imaginé",
-   "publicado": "2026-11-26T23:03:28Z",
-   "segundos": 1364,
-   "miniatura": "https://i.ytimg.com/vi/RMKa8B42acI/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
