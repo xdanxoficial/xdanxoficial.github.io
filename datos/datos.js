@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-05T08:50:45Z",
+ "actualizado": "2026-12-05T23:53:28Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8300,
+   "suscriptores": 8310,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 4890,
+   "suscriptores": 4900,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -207,15 +207,6 @@ window.DATOS = {
    "segundos": 957,
    "miniatura": "https://i.ytimg.com/vi/95DRfncXXVo/maxresdefault.jpg",
    "canal": "xdanx",
-   "esta_semana": true
-  },
-  {
-   "id": "WAO9gZtUaE4",
-   "titulo": "3 Metros Sobre el Cielo es lo Más Cringe del Cine",
-   "publicado": "2026-11-28T23:31:26Z",
-   "segundos": 2293,
-   "miniatura": "https://i.ytimg.com/vi/WAO9gZtUaE4/maxresdefault.jpg",
-   "canal": "danx",
    "esta_semana": true
   }
  ]
