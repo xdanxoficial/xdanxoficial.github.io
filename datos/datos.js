@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-04T17:46:26Z",
+ "actualizado": "2026-12-05T00:42:53Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 134000,
-   "total_videos": 366,
+   "total_videos": 367,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "gYTplchy8f0",
+     "titulo": "Las Novias de Espartaco 18 Son Peor de lo que Pensé",
+     "publicado": "2026-12-04T21:39:34Z",
+     "segundos": 3646,
+     "miniatura": "https://i.ytimg.com/vi/gYTplchy8f0/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "WEB2N6xJNkw",
      "titulo": "La Oscura Historia Detrás de los Videos Shockeantes de Internet",
@@ -83,14 +91,6 @@ window.DATOS = {
      "segundos": 1985,
      "miniatura": "https://i.ytimg.com/vi/Id1JKrCDNhg/maxresdefault.jpg",
      "canal": "danx"
-    },
-    {
-     "id": "WAO9gZtUaE4",
-     "titulo": "3 Metros Sobre el Cielo es lo Más Cringe del Cine",
-     "publicado": "2026-11-28T23:31:26Z",
-     "segundos": 2293,
-     "miniatura": "https://i.ytimg.com/vi/WAO9gZtUaE4/maxresdefault.jpg",
-     "canal": "danx"
     }
    ]
   },
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8280,
+   "suscriptores": 8300,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 4870,
+   "suscriptores": 4880,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "gYTplchy8f0",
+   "titulo": "Las Novias de Espartaco 18 Son Peor de lo que Pensé",
+   "publicado": "2026-12-04T21:39:34Z",
+   "segundos": 3646,
+   "miniatura": "https://i.ytimg.com/vi/gYTplchy8f0/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "WEB2N6xJNkw",
    "titulo": "La Oscura Historia Detrás de los Videos Shockeantes de Internet",
@@ -206,15 +215,6 @@ window.DATOS = {
    "publicado": "2026-11-28T23:31:26Z",
    "segundos": 2293,
    "miniatura": "https://i.ytimg.com/vi/WAO9gZtUaE4/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "I7dr3izwU10",
-   "titulo": "La Trágica Caída de Brayan Soto",
-   "publicado": "2026-11-27T22:40:38Z",
-   "segundos": 2162,
-   "miniatura": "https://i.ytimg.com/vi/I7dr3izwU10/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
