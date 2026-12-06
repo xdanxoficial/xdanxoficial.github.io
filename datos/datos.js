@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-05T23:53:28Z",
+ "actualizado": "2026-12-06T06:18:04Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 134000,
-   "total_videos": 367,
+   "total_videos": 368,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "P4zEHW2OPeQ",
+     "titulo": "Los Casos del AZÚL Más Perturbadores que Existen",
+     "publicado": "2026-12-06T00:41:56Z",
+     "segundos": 1848,
+     "miniatura": "https://i.ytimg.com/vi/P4zEHW2OPeQ/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "gYTplchy8f0",
      "titulo": "Las Novias de Espartaco 18 Son Peor de lo que Pensé",
@@ -82,14 +90,6 @@ window.DATOS = {
      "publicado": "2026-11-30T22:08:52Z",
      "segundos": 2726,
      "miniatura": "https://i.ytimg.com/vi/FCJFK14SGTA/maxresdefault.jpg",
-     "canal": "danx"
-    },
-    {
-     "id": "Id1JKrCDNhg",
-     "titulo": "¿Cuánto Durarías Vivo en la Prehistoria? *reacción xDanx*",
-     "publicado": "2026-11-29T23:05:09Z",
-     "segundos": 1985,
-     "miniatura": "https://i.ytimg.com/vi/Id1JKrCDNhg/maxresdefault.jpg",
      "canal": "danx"
     }
    ]
@@ -165,6 +165,15 @@ window.DATOS = {
  ],
  "rotacion": [
   {
+   "id": "P4zEHW2OPeQ",
+   "titulo": "Los Casos del AZÚL Más Perturbadores que Existen",
+   "publicado": "2026-12-06T00:41:56Z",
+   "segundos": 1848,
+   "miniatura": "https://i.ytimg.com/vi/P4zEHW2OPeQ/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
+  {
    "id": "gYTplchy8f0",
    "titulo": "Las Novias de Espartaco 18 Son Peor de lo que Pensé",
    "publicado": "2026-12-04T21:39:34Z",
@@ -198,15 +207,6 @@ window.DATOS = {
    "segundos": 1985,
    "miniatura": "https://i.ytimg.com/vi/Id1JKrCDNhg/maxresdefault.jpg",
    "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "95DRfncXXVo",
-   "titulo": "La Peor Campaña del Gobierno que Costó 12O MILLONES",
-   "publicado": "2026-11-29T01:20:08Z",
-   "segundos": 957,
-   "miniatura": "https://i.ytimg.com/vi/95DRfncXXVo/maxresdefault.jpg",
-   "canal": "xdanx",
    "esta_semana": true
   }
  ]
