@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-07T15:59:23Z",
+ "actualizado": "2026-12-08T04:56:18Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 134000,
-   "total_videos": 368,
+   "total_videos": 369,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "zKY10wn3PBs",
+     "titulo": "Los Hijos Malagradecidos que se Avergüenzan de sus Padres Son lo Peor",
+     "publicado": "2026-12-07T21:32:46Z",
+     "segundos": 2464,
+     "miniatura": "https://i.ytimg.com/vi/zKY10wn3PBs/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "P4zEHW2OPeQ",
      "titulo": "Los Casos del AZÚL Más Perturbadores que Existen",
@@ -82,14 +90,6 @@ window.DATOS = {
      "publicado": "2026-12-02T21:58:40Z",
      "segundos": 2215,
      "miniatura": "https://i.ytimg.com/vi/WEB2N6xJNkw/maxresdefault.jpg",
-     "canal": "danx"
-    },
-    {
-     "id": "FCJFK14SGTA",
-     "titulo": "La Caída de Alexby es Peor de lo que Pensé",
-     "publicado": "2026-11-30T22:08:52Z",
-     "segundos": 2726,
-     "miniatura": "https://i.ytimg.com/vi/FCJFK14SGTA/maxresdefault.jpg",
      "canal": "danx"
     }
    ]
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 4920,
+   "suscriptores": 4930,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "zKY10wn3PBs",
+   "titulo": "Los Hijos Malagradecidos que se Avergüenzan de sus Padres Son lo Peor",
+   "publicado": "2026-12-07T21:32:46Z",
+   "segundos": 2464,
+   "miniatura": "https://i.ytimg.com/vi/zKY10wn3PBs/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "P4zEHW2OPeQ",
    "titulo": "Los Casos del AZÚL Más Perturbadores que Existen",
@@ -188,15 +197,6 @@ window.DATOS = {
    "publicado": "2026-12-02T21:58:40Z",
    "segundos": 2215,
    "miniatura": "https://i.ytimg.com/vi/WEB2N6xJNkw/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "FCJFK14SGTA",
-   "titulo": "La Caída de Alexby es Peor de lo que Pensé",
-   "publicado": "2026-11-30T22:08:52Z",
-   "segundos": 2726,
-   "miniatura": "https://i.ytimg.com/vi/FCJFK14SGTA/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
