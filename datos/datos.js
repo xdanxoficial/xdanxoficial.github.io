@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-09T02:01:41Z",
+ "actualizado": "2026-12-09T15:18:00Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,7 +57,7 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 134000,
-   "total_videos": 369,
+   "total_videos": 368,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
     {
