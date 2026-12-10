@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-09T15:18:00Z",
+ "actualizado": "2026-12-10T05:53:38Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 134000,
-   "total_videos": 368,
+   "total_videos": 370,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "YsG-lzD8j2U",
+     "titulo": "El Regreso de Nimu Es Peor de lo que Pensé",
+     "publicado": "2026-12-09T22:48:23Z",
+     "segundos": 2388,
+     "miniatura": "https://i.ytimg.com/vi/YsG-lzD8j2U/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "zKY10wn3PBs",
      "titulo": "Los Hijos Malagradecidos que se Avergüenzan de sus Padres Son lo Peor",
@@ -83,14 +91,6 @@ window.DATOS = {
      "segundos": 3646,
      "miniatura": "https://i.ytimg.com/vi/gYTplchy8f0/maxresdefault.jpg",
      "canal": "danx"
-    },
-    {
-     "id": "WEB2N6xJNkw",
-     "titulo": "La Oscura Historia Detrás de los Videos Shockeantes de Internet",
-     "publicado": "2026-12-02T21:58:40Z",
-     "segundos": 2215,
-     "miniatura": "https://i.ytimg.com/vi/WEB2N6xJNkw/maxresdefault.jpg",
-     "canal": "danx"
     }
    ]
   },
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8330,
+   "suscriptores": 8340,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 4950,
+   "suscriptores": 4970,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "YsG-lzD8j2U",
+   "titulo": "El Regreso de Nimu Es Peor de lo que Pensé",
+   "publicado": "2026-12-09T22:48:23Z",
+   "segundos": 2388,
+   "miniatura": "https://i.ytimg.com/vi/YsG-lzD8j2U/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "zKY10wn3PBs",
    "titulo": "Los Hijos Malagradecidos que se Avergüenzan de sus Padres Son lo Peor",
@@ -188,15 +197,6 @@ window.DATOS = {
    "publicado": "2026-12-04T21:39:34Z",
    "segundos": 3646,
    "miniatura": "https://i.ytimg.com/vi/gYTplchy8f0/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "WEB2N6xJNkw",
-   "titulo": "La Oscura Historia Detrás de los Videos Shockeantes de Internet",
-   "publicado": "2026-12-02T21:58:40Z",
-   "segundos": 2215,
-   "miniatura": "https://i.ytimg.com/vi/WEB2N6xJNkw/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
