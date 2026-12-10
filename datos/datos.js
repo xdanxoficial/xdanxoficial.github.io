@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-10T05:53:38Z",
+ "actualizado": "2026-12-10T22:06:02Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 134000,
-   "total_videos": 370,
+   "total_videos": 371,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "2qlTh2N17pA",
+     "titulo": "Los Hombres Pick Me Son Peor de lo que Pensé",
+     "publicado": "2026-12-10T21:03:35Z",
+     "segundos": 2102,
+     "miniatura": "https://i.ytimg.com/vi/2qlTh2N17pA/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "YsG-lzD8j2U",
      "titulo": "El Regreso de Nimu Es Peor de lo que Pensé",
@@ -83,14 +91,6 @@ window.DATOS = {
      "segundos": 1848,
      "miniatura": "https://i.ytimg.com/vi/P4zEHW2OPeQ/maxresdefault.jpg",
      "canal": "danx"
-    },
-    {
-     "id": "gYTplchy8f0",
-     "titulo": "Las Novias de Espartaco 18 Son Peor de lo que Pensé",
-     "publicado": "2026-12-04T21:39:34Z",
-     "segundos": 3646,
-     "miniatura": "https://i.ytimg.com/vi/gYTplchy8f0/maxresdefault.jpg",
-     "canal": "danx"
     }
    ]
   },
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8340,
+   "suscriptores": 8350,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 4970,
+   "suscriptores": 4980,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "2qlTh2N17pA",
+   "titulo": "Los Hombres Pick Me Son Peor de lo que Pensé",
+   "publicado": "2026-12-10T21:03:35Z",
+   "segundos": 2102,
+   "miniatura": "https://i.ytimg.com/vi/2qlTh2N17pA/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "YsG-lzD8j2U",
    "titulo": "El Regreso de Nimu Es Peor de lo que Pensé",
