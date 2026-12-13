@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-12T20:58:23Z",
+ "actualizado": "2026-12-13T09:03:28Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 135000,
-   "total_videos": 372,
+   "total_videos": 373,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "L3cM9aNb6aI",
+     "titulo": "El Iceberg de los Trastornos Mentales Es Peor de lo que Pensé",
+     "publicado": "2026-12-12T23:00:02Z",
+     "segundos": 4348,
+     "miniatura": "https://i.ytimg.com/vi/L3cM9aNb6aI/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "ecEj38lkh1E",
      "titulo": "Qué Pasó con los Participantes Más Amados de MrBeast",
@@ -83,14 +91,6 @@ window.DATOS = {
      "segundos": 2388,
      "miniatura": "https://i.ytimg.com/vi/YsG-lzD8j2U/maxresdefault.jpg",
      "canal": "danx"
-    },
-    {
-     "id": "zKY10wn3PBs",
-     "titulo": "Los Hijos Malagradecidos que se Avergüenzan de sus Padres Son lo Peor",
-     "publicado": "2026-12-07T21:32:46Z",
-     "segundos": 2464,
-     "miniatura": "https://i.ytimg.com/vi/zKY10wn3PBs/maxresdefault.jpg",
-     "canal": "danx"
     }
    ]
   },
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8370,
+   "suscriptores": 8380,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 5010,
+   "suscriptores": 5020,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "L3cM9aNb6aI",
+   "titulo": "El Iceberg de los Trastornos Mentales Es Peor de lo que Pensé",
+   "publicado": "2026-12-12T23:00:02Z",
+   "segundos": 4348,
+   "miniatura": "https://i.ytimg.com/vi/L3cM9aNb6aI/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "ecEj38lkh1E",
    "titulo": "Qué Pasó con los Participantes Más Amados de MrBeast",
@@ -197,15 +206,6 @@ window.DATOS = {
    "publicado": "2026-12-07T21:32:46Z",
    "segundos": 2464,
    "miniatura": "https://i.ytimg.com/vi/zKY10wn3PBs/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "P4zEHW2OPeQ",
-   "titulo": "Los Casos del AZÚL Más Perturbadores que Existen",
-   "publicado": "2026-12-06T00:41:56Z",
-   "segundos": 1848,
-   "miniatura": "https://i.ytimg.com/vi/P4zEHW2OPeQ/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
