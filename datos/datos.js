@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-13T09:03:28Z",
+ "actualizado": "2026-12-14T01:15:29Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 135000,
-   "total_videos": 373,
+   "total_videos": 374,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "IvgIExu56YQ",
+     "titulo": "El Xokas Es Peor de lo que Pensé",
+     "publicado": "2026-12-13T23:43:49Z",
+     "segundos": 4751,
+     "miniatura": "https://i.ytimg.com/vi/IvgIExu56YQ/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "L3cM9aNb6aI",
      "titulo": "El Iceberg de los Trastornos Mentales Es Peor de lo que Pensé",
@@ -82,14 +90,6 @@ window.DATOS = {
      "publicado": "2026-12-10T21:03:35Z",
      "segundos": 2102,
      "miniatura": "https://i.ytimg.com/vi/2qlTh2N17pA/maxresdefault.jpg",
-     "canal": "danx"
-    },
-    {
-     "id": "YsG-lzD8j2U",
-     "titulo": "El Regreso de Nimu Es Peor de lo que Pensé",
-     "publicado": "2026-12-09T22:48:23Z",
-     "segundos": 2388,
-     "miniatura": "https://i.ytimg.com/vi/YsG-lzD8j2U/maxresdefault.jpg",
      "canal": "danx"
     }
    ]
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 5020,
+   "suscriptores": 5030,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "IvgIExu56YQ",
+   "titulo": "El Xokas Es Peor de lo que Pensé",
+   "publicado": "2026-12-13T23:43:49Z",
+   "segundos": 4751,
+   "miniatura": "https://i.ytimg.com/vi/IvgIExu56YQ/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "L3cM9aNb6aI",
    "titulo": "El Iceberg de los Trastornos Mentales Es Peor de lo que Pensé",
