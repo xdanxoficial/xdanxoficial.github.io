@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-14T16:09:00Z",
+ "actualizado": "2026-12-15T12:56:37Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 135000,
-   "total_videos": 374,
+   "total_videos": 375,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "WC5HTrLaNOw",
+     "titulo": "El Real Problema de Jongotti",
+     "publicado": "2026-12-14T21:37:07Z",
+     "segundos": 2163,
+     "miniatura": "https://i.ytimg.com/vi/WC5HTrLaNOw/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "IvgIExu56YQ",
      "titulo": "El Xokas Es Peor de lo que Pensé",
@@ -82,14 +90,6 @@ window.DATOS = {
      "publicado": "2026-12-11T22:01:31Z",
      "segundos": 3590,
      "miniatura": "https://i.ytimg.com/vi/ecEj38lkh1E/maxresdefault.jpg",
-     "canal": "danx"
-    },
-    {
-     "id": "2qlTh2N17pA",
-     "titulo": "Los Hombres Pick Me Son Peor de lo que Pensé",
-     "publicado": "2026-12-10T21:03:35Z",
-     "segundos": 2102,
-     "miniatura": "https://i.ytimg.com/vi/2qlTh2N17pA/maxresdefault.jpg",
      "canal": "danx"
     }
    ]
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 5030,
+   "suscriptores": 5040,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "WC5HTrLaNOw",
+   "titulo": "El Real Problema de Jongotti",
+   "publicado": "2026-12-14T21:37:07Z",
+   "segundos": 2163,
+   "miniatura": "https://i.ytimg.com/vi/WC5HTrLaNOw/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "IvgIExu56YQ",
    "titulo": "El Xokas Es Peor de lo que Pensé",
@@ -206,15 +215,6 @@ window.DATOS = {
    "publicado": "2026-12-09T22:48:23Z",
    "segundos": 2388,
    "miniatura": "https://i.ytimg.com/vi/YsG-lzD8j2U/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "zKY10wn3PBs",
-   "titulo": "Los Hijos Malagradecidos que se Avergüenzan de sus Padres Son lo Peor",
-   "publicado": "2026-12-07T21:32:46Z",
-   "segundos": 2464,
-   "miniatura": "https://i.ytimg.com/vi/zKY10wn3PBs/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
