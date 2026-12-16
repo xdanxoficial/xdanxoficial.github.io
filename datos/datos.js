@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-16T17:29:23Z",
+ "actualizado": "2026-12-16T23:31:19Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -72,7 +72,7 @@ window.DATOS = {
      "id": "WC5HTrLaNOw",
      "titulo": "El Real Problema de Jongotti",
      "publicado": "2026-12-14T21:37:07Z",
-     "segundos": 2163,
+     "segundos": 2135,
      "miniatura": "https://i.ytimg.com/vi/WC5HTrLaNOw/maxresdefault.jpg",
      "canal": "danx"
     },
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8400,
+   "suscriptores": 8410,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 5050,
+   "suscriptores": 5060,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -177,7 +177,7 @@ window.DATOS = {
    "id": "WC5HTrLaNOw",
    "titulo": "El Real Problema de Jongotti",
    "publicado": "2026-12-14T21:37:07Z",
-   "segundos": 2163,
+   "segundos": 2135,
    "miniatura": "https://i.ytimg.com/vi/WC5HTrLaNOw/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
@@ -215,15 +215,6 @@ window.DATOS = {
    "publicado": "2026-12-10T21:03:35Z",
    "segundos": 2102,
    "miniatura": "https://i.ytimg.com/vi/2qlTh2N17pA/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "YsG-lzD8j2U",
-   "titulo": "El Regreso de Nimu Es Peor de lo que Pensé",
-   "publicado": "2026-12-09T22:48:23Z",
-   "segundos": 2388,
-   "miniatura": "https://i.ytimg.com/vi/YsG-lzD8j2U/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
