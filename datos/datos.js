@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-15T12:56:37Z",
+ "actualizado": "2026-12-16T06:24:40Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -10,7 +10,7 @@ window.DATOS = {
    "descripcion": "Se supone que este es un canal \"\"Gracioso\"\"",
    "foto": "https://yt3.ggpht.com/ytc/AIdro_lUzYRkp9_RYmx2aLvmCuGtYfHqPM1HpNuud_M5dl_JXGM=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/0nkxkVC4R9FHloHovqVUyfj5G9TP-YZ2u6UIyqrZdl8cSzL2_WNIpDQupRHttI1Wd8Gw3CdcAKE=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
-   "suscriptores": 648000,
+   "suscriptores": 649000,
    "total_videos": 262,
    "url": "https://www.youtube.com/@xdanx1",
    "ultimos": [
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 135000,
-   "total_videos": 375,
+   "total_videos": 376,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "5Xsdtl8d9V8",
+     "titulo": "Debemos Detener a Gattouz",
+     "publicado": "2026-12-15T23:41:17Z",
+     "segundos": 2822,
+     "miniatura": "https://i.ytimg.com/vi/5Xsdtl8d9V8/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "WC5HTrLaNOw",
      "titulo": "El Real Problema de Jongotti",
@@ -83,14 +91,6 @@ window.DATOS = {
      "segundos": 4348,
      "miniatura": "https://i.ytimg.com/vi/L3cM9aNb6aI/maxresdefault.jpg",
      "canal": "danx"
-    },
-    {
-     "id": "ecEj38lkh1E",
-     "titulo": "Qué Pasó con los Participantes Más Amados de MrBeast",
-     "publicado": "2026-12-11T22:01:31Z",
-     "segundos": 3590,
-     "miniatura": "https://i.ytimg.com/vi/ecEj38lkh1E/maxresdefault.jpg",
-     "canal": "danx"
     }
    ]
   },
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8390,
+   "suscriptores": 8400,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "5Xsdtl8d9V8",
+   "titulo": "Debemos Detener a Gattouz",
+   "publicado": "2026-12-15T23:41:17Z",
+   "segundos": 2822,
+   "miniatura": "https://i.ytimg.com/vi/5Xsdtl8d9V8/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "WC5HTrLaNOw",
    "titulo": "El Real Problema de Jongotti",
