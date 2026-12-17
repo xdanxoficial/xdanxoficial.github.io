@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-17T11:33:10Z",
+ "actualizado": "2026-12-17T21:52:09Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -206,15 +206,6 @@ window.DATOS = {
    "publicado": "2026-12-11T22:01:31Z",
    "segundos": 3590,
    "miniatura": "https://i.ytimg.com/vi/ecEj38lkh1E/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "2qlTh2N17pA",
-   "titulo": "Los Hombres Pick Me Son Peor de lo que Pensé",
-   "publicado": "2026-12-10T21:03:35Z",
-   "segundos": 2102,
-   "miniatura": "https://i.ytimg.com/vi/2qlTh2N17pA/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
