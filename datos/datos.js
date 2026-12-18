@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-17T21:52:09Z",
+ "actualizado": "2026-12-18T01:16:10Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 135000,
-   "total_videos": 376,
+   "total_videos": 377,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "BrpqaEMhB5g",
+     "titulo": "Nikocado Avocado Destruyó su Cuerpo por Dinero",
+     "publicado": "2026-12-18T00:25:40Z",
+     "segundos": 2015,
+     "miniatura": "https://i.ytimg.com/vi/BrpqaEMhB5g/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "5Xsdtl8d9V8",
      "titulo": "Debemos Detener a Gattouz",
@@ -82,14 +90,6 @@ window.DATOS = {
      "publicado": "2026-12-13T23:43:49Z",
      "segundos": 4751,
      "miniatura": "https://i.ytimg.com/vi/IvgIExu56YQ/maxresdefault.jpg",
-     "canal": "danx"
-    },
-    {
-     "id": "L3cM9aNb6aI",
-     "titulo": "El Iceberg de los Trastornos Mentales Es Peor de lo que Pensé",
-     "publicado": "2026-12-12T23:00:02Z",
-     "segundos": 4348,
-     "miniatura": "https://i.ytimg.com/vi/L3cM9aNb6aI/maxresdefault.jpg",
      "canal": "danx"
     }
    ]
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "BrpqaEMhB5g",
+   "titulo": "Nikocado Avocado Destruyó su Cuerpo por Dinero",
+   "publicado": "2026-12-18T00:25:40Z",
+   "segundos": 2015,
+   "miniatura": "https://i.ytimg.com/vi/BrpqaEMhB5g/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "5Xsdtl8d9V8",
    "titulo": "Debemos Detener a Gattouz",
