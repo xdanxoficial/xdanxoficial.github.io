@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-18T18:40:24Z",
+ "actualizado": "2026-12-18T22:39:18Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -206,15 +206,6 @@ window.DATOS = {
    "publicado": "2026-12-12T23:00:02Z",
    "segundos": 4348,
    "miniatura": "https://i.ytimg.com/vi/L3cM9aNb6aI/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "ecEj38lkh1E",
-   "titulo": "Qué Pasó con los Participantes Más Amados de MrBeast",
-   "publicado": "2026-12-11T22:01:31Z",
-   "segundos": 3590,
-   "miniatura": "https://i.ytimg.com/vi/ecEj38lkh1E/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
