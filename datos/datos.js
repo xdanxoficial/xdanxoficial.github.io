@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-19T21:35:49Z",
+ "actualizado": "2026-12-20T00:32:52Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 5100,
+   "suscriptores": 5110,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -197,15 +197,6 @@ window.DATOS = {
    "publicado": "2026-12-13T23:43:49Z",
    "segundos": 4751,
    "miniatura": "https://i.ytimg.com/vi/IvgIExu56YQ/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "L3cM9aNb6aI",
-   "titulo": "El Iceberg de los Trastornos Mentales Es Peor de lo que Pensé",
-   "publicado": "2026-12-12T23:00:02Z",
-   "segundos": 4348,
-   "miniatura": "https://i.ytimg.com/vi/L3cM9aNb6aI/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
