@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-20T00:32:52Z",
+ "actualizado": "2026-12-20T05:56:21Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 135000,
-   "total_videos": 377,
+   "total_videos": 378,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "sCwYxrKQ0nE",
+     "titulo": "La Prehistoria Era Peor de lo que Pensé💀",
+     "publicado": "2026-12-20T02:16:16Z",
+     "segundos": 1866,
+     "miniatura": "https://i.ytimg.com/vi/sCwYxrKQ0nE/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "BrpqaEMhB5g",
      "titulo": "Nikocado Avocado Destruyó su Cuerpo por Dinero",
@@ -82,14 +90,6 @@ window.DATOS = {
      "publicado": "2026-12-14T21:37:07Z",
      "segundos": 2135,
      "miniatura": "https://i.ytimg.com/vi/WC5HTrLaNOw/maxresdefault.jpg",
-     "canal": "danx"
-    },
-    {
-     "id": "IvgIExu56YQ",
-     "titulo": "El Xokas Es Peor de lo que Pensé",
-     "publicado": "2026-12-13T23:43:49Z",
-     "segundos": 4751,
-     "miniatura": "https://i.ytimg.com/vi/IvgIExu56YQ/maxresdefault.jpg",
      "canal": "danx"
     }
    ]
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "sCwYxrKQ0nE",
+   "titulo": "La Prehistoria Era Peor de lo que Pensé💀",
+   "publicado": "2026-12-20T02:16:16Z",
+   "segundos": 1866,
+   "miniatura": "https://i.ytimg.com/vi/sCwYxrKQ0nE/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "BrpqaEMhB5g",
    "titulo": "Nikocado Avocado Destruyó su Cuerpo por Dinero",
