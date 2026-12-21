@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-21T15:57:30Z",
+ "actualizado": "2026-12-21T22:55:03Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -198,7 +198,7 @@ window.DATOS = {
    "segundos": 2135,
    "miniatura": "https://i.ytimg.com/vi/WC5HTrLaNOw/maxresdefault.jpg",
    "canal": "danx",
-   "esta_semana": true
+   "esta_semana": false
   }
  ]
 };
