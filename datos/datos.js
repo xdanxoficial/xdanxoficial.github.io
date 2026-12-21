@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-20T20:31:23Z",
+ "actualizado": "2026-12-21T00:14:57Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -197,15 +197,6 @@ window.DATOS = {
    "publicado": "2026-12-14T21:37:07Z",
    "segundos": 2135,
    "miniatura": "https://i.ytimg.com/vi/WC5HTrLaNOw/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "IvgIExu56YQ",
-   "titulo": "El Xokas Es Peor de lo que Pensé",
-   "publicado": "2026-12-13T23:43:49Z",
-   "segundos": 4751,
-   "miniatura": "https://i.ytimg.com/vi/IvgIExu56YQ/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
