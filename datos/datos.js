@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-23T18:05:00Z",
+ "actualizado": "2026-12-23T23:23:46Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 135000,
-   "total_videos": 379,
+   "total_videos": 380,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "WBCUVsCgesg",
+     "titulo": "La Obsesión por Ser Blancos Es Peor de lo que Pensé *reacción xDanx*",
+     "publicado": "2026-12-23T23:12:26Z",
+     "segundos": 2004,
+     "miniatura": "https://i.ytimg.com/vi/WBCUVsCgesg/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "gugugK63D4U",
      "titulo": "El Real Problema de la Invasión Flaite en Chile",
@@ -82,14 +90,6 @@ window.DATOS = {
      "publicado": "2026-12-18T00:25:40Z",
      "segundos": 2015,
      "miniatura": "https://i.ytimg.com/vi/BrpqaEMhB5g/maxresdefault.jpg",
-     "canal": "danx"
-    },
-    {
-     "id": "5Xsdtl8d9V8",
-     "titulo": "Debemos Detener a Gattouz",
-     "publicado": "2026-12-15T23:41:17Z",
-     "segundos": 2822,
-     "miniatura": "https://i.ytimg.com/vi/5Xsdtl8d9V8/maxresdefault.jpg",
      "canal": "danx"
     }
    ]
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 5150,
+   "suscriptores": 5160,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "WBCUVsCgesg",
+   "titulo": "La Obsesión por Ser Blancos Es Peor de lo que Pensé *reacción xDanx*",
+   "publicado": "2026-12-23T23:12:26Z",
+   "segundos": 2004,
+   "miniatura": "https://i.ytimg.com/vi/WBCUVsCgesg/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "gugugK63D4U",
    "titulo": "El Real Problema de la Invasión Flaite en Chile",
@@ -190,15 +199,6 @@ window.DATOS = {
    "miniatura": "https://i.ytimg.com/vi/BrpqaEMhB5g/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
-  },
-  {
-   "id": "5Xsdtl8d9V8",
-   "titulo": "Debemos Detener a Gattouz",
-   "publicado": "2026-12-15T23:41:17Z",
-   "segundos": 2822,
-   "miniatura": "https://i.ytimg.com/vi/5Xsdtl8d9V8/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": false
   }
  ]
 };
