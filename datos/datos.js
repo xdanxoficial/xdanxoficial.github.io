@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-22T23:27:08Z",
+ "actualizado": "2026-12-23T03:33:00Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -10,7 +10,7 @@ window.DATOS = {
    "descripcion": "Se supone que este es un canal \"\"Gracioso\"\"",
    "foto": "https://yt3.ggpht.com/ytc/AIdro_lUzYRkp9_RYmx2aLvmCuGtYfHqPM1HpNuud_M5dl_JXGM=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/0nkxkVC4R9FHloHovqVUyfj5G9TP-YZ2u6UIyqrZdl8cSzL2_WNIpDQupRHttI1Wd8Gw3CdcAKE=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
-   "suscriptores": 649000,
+   "suscriptores": 650000,
    "total_videos": 262,
    "url": "https://www.youtube.com/@xdanx1",
    "ultimos": [
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 5140,
+   "suscriptores": 5150,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -198,7 +198,7 @@ window.DATOS = {
    "segundos": 2822,
    "miniatura": "https://i.ytimg.com/vi/5Xsdtl8d9V8/maxresdefault.jpg",
    "canal": "danx",
-   "esta_semana": true
+   "esta_semana": false
   }
  ]
 };
