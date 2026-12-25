@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-24T17:52:50Z",
+ "actualizado": "2026-12-25T02:54:57Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 135000,
-   "total_videos": 380,
+   "total_videos": 381,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "FLvc-r5b0c0",
+     "titulo": "El Real Problema de los Otakus *reacción xDanx*",
+     "publicado": "2026-12-24T23:29:59Z",
+     "segundos": 1658,
+     "miniatura": "https://i.ytimg.com/vi/FLvc-r5b0c0/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "WBCUVsCgesg",
      "titulo": "La Obsesión por Ser Blancos Es Peor de lo que Pensé *reacción xDanx*",
@@ -83,14 +91,6 @@ window.DATOS = {
      "segundos": 1866,
      "miniatura": "https://i.ytimg.com/vi/sCwYxrKQ0nE/maxresdefault.jpg",
      "canal": "danx"
-    },
-    {
-     "id": "BrpqaEMhB5g",
-     "titulo": "Nikocado Avocado Destruyó su Cuerpo por Dinero",
-     "publicado": "2026-12-18T00:25:40Z",
-     "segundos": 2015,
-     "miniatura": "https://i.ytimg.com/vi/BrpqaEMhB5g/maxresdefault.jpg",
-     "canal": "danx"
     }
    ]
   },
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8490,
+   "suscriptores": 8500,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -165,6 +165,15 @@ window.DATOS = {
  ],
  "rotacion": [
   {
+   "id": "FLvc-r5b0c0",
+   "titulo": "El Real Problema de los Otakus *reacción xDanx*",
+   "publicado": "2026-12-24T23:29:59Z",
+   "segundos": 1658,
+   "miniatura": "https://i.ytimg.com/vi/FLvc-r5b0c0/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
+  {
    "id": "WBCUVsCgesg",
    "titulo": "La Obsesión por Ser Blancos Es Peor de lo que Pensé *reacción xDanx*",
    "publicado": "2026-12-23T23:12:26Z",
@@ -188,15 +197,6 @@ window.DATOS = {
    "publicado": "2026-12-20T02:16:16Z",
    "segundos": 1866,
    "miniatura": "https://i.ytimg.com/vi/sCwYxrKQ0nE/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "BrpqaEMhB5g",
-   "titulo": "Nikocado Avocado Destruyó su Cuerpo por Dinero",
-   "publicado": "2026-12-18T00:25:40Z",
-   "segundos": 2015,
-   "miniatura": "https://i.ytimg.com/vi/BrpqaEMhB5g/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
