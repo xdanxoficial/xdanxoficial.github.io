@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-26T19:57:35Z",
+ "actualizado": "2026-12-26T23:30:45Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 136000,
-   "total_videos": 382,
+   "total_videos": 383,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "J03HFn2maU4",
+     "titulo": "¿Por Qué Ahora Todos Odian a Fernanfloo?",
+     "publicado": "2026-12-26T22:44:10Z",
+     "segundos": 1302,
+     "miniatura": "https://i.ytimg.com/vi/J03HFn2maU4/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "_KtCNrWAkMQ",
      "titulo": "Los Crímenes Más Oscuros de Chile Son Peores de lo que Pensé",
@@ -83,14 +91,6 @@ window.DATOS = {
      "segundos": 2004,
      "miniatura": "https://i.ytimg.com/vi/WBCUVsCgesg/maxresdefault.jpg",
      "canal": "danx"
-    },
-    {
-     "id": "gugugK63D4U",
-     "titulo": "El Real Problema de la Invasión Flaite en Chile",
-     "publicado": "2026-12-22T00:52:58Z",
-     "segundos": 1593,
-     "miniatura": "https://i.ytimg.com/vi/gugugK63D4U/maxresdefault.jpg",
-     "canal": "danx"
     }
    ]
   },
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8510,
+   "suscriptores": 8520,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "J03HFn2maU4",
+   "titulo": "¿Por Qué Ahora Todos Odian a Fernanfloo?",
+   "publicado": "2026-12-26T22:44:10Z",
+   "segundos": 1302,
+   "miniatura": "https://i.ytimg.com/vi/J03HFn2maU4/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "_KtCNrWAkMQ",
    "titulo": "Los Crímenes Más Oscuros de Chile Son Peores de lo que Pensé",
