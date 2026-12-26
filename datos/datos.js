@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-25T17:10:49Z",
+ "actualizado": "2026-12-26T02:31:04Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 135000,
-   "total_videos": 381,
+   "total_videos": 382,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "_KtCNrWAkMQ",
+     "titulo": "Los Crímenes Más Oscuros de Chile Son Peores de lo que Pensé",
+     "publicado": "2026-12-25T23:31:40Z",
+     "segundos": 2362,
+     "miniatura": "https://i.ytimg.com/vi/_KtCNrWAkMQ/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "FLvc-r5b0c0",
      "titulo": "El Real Problema de los Otakus *reacción xDanx*",
@@ -83,14 +91,6 @@ window.DATOS = {
      "segundos": 1593,
      "miniatura": "https://i.ytimg.com/vi/gugugK63D4U/maxresdefault.jpg",
      "canal": "danx"
-    },
-    {
-     "id": "sCwYxrKQ0nE",
-     "titulo": "La Prehistoria Era Peor de lo que Pensé💀",
-     "publicado": "2026-12-20T02:16:16Z",
-     "segundos": 1866,
-     "miniatura": "https://i.ytimg.com/vi/sCwYxrKQ0nE/maxresdefault.jpg",
-     "canal": "danx"
     }
    ]
   },
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8500,
+   "suscriptores": 8510,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 5180,
+   "suscriptores": 5190,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "_KtCNrWAkMQ",
+   "titulo": "Los Crímenes Más Oscuros de Chile Son Peores de lo que Pensé",
+   "publicado": "2026-12-25T23:31:40Z",
+   "segundos": 2362,
+   "miniatura": "https://i.ytimg.com/vi/_KtCNrWAkMQ/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "FLvc-r5b0c0",
    "titulo": "El Real Problema de los Otakus *reacción xDanx*",
