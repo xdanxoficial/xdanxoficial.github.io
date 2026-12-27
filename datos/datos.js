@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-26T23:30:45Z",
+ "actualizado": "2026-12-27T04:44:51Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 5190,
+   "suscriptores": 5200,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -206,15 +206,6 @@ window.DATOS = {
    "publicado": "2026-12-22T00:52:58Z",
    "segundos": 1593,
    "miniatura": "https://i.ytimg.com/vi/gugugK63D4U/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "sCwYxrKQ0nE",
-   "titulo": "La Prehistoria Era Peor de lo que Pensé💀",
-   "publicado": "2026-12-20T02:16:16Z",
-   "segundos": 1866,
-   "miniatura": "https://i.ytimg.com/vi/sCwYxrKQ0nE/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
