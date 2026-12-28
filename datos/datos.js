@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-27T04:44:51Z",
+ "actualizado": "2026-12-28T01:58:37Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 136000,
-   "total_videos": 383,
+   "total_videos": 384,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "ELQzc6KSaBw",
+     "titulo": "Debemos Detener a Estos Streamers Ridículos",
+     "publicado": "2026-12-27T23:00:37Z",
+     "segundos": 1798,
+     "miniatura": "https://i.ytimg.com/vi/ELQzc6KSaBw/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "J03HFn2maU4",
      "titulo": "¿Por Qué Ahora Todos Odian a Fernanfloo?",
@@ -82,14 +90,6 @@ window.DATOS = {
      "publicado": "2026-12-24T23:29:59Z",
      "segundos": 1658,
      "miniatura": "https://i.ytimg.com/vi/FLvc-r5b0c0/maxresdefault.jpg",
-     "canal": "danx"
-    },
-    {
-     "id": "WBCUVsCgesg",
-     "titulo": "La Obsesión por Ser Blancos Es Peor de lo que Pensé *reacción xDanx*",
-     "publicado": "2026-12-23T23:12:26Z",
-     "segundos": 2004,
-     "miniatura": "https://i.ytimg.com/vi/WBCUVsCgesg/maxresdefault.jpg",
      "canal": "danx"
     }
    ]
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "ELQzc6KSaBw",
+   "titulo": "Debemos Detener a Estos Streamers Ridículos",
+   "publicado": "2026-12-27T23:00:37Z",
+   "segundos": 1798,
+   "miniatura": "https://i.ytimg.com/vi/ELQzc6KSaBw/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "J03HFn2maU4",
    "titulo": "¿Por Qué Ahora Todos Odian a Fernanfloo?",
