@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-28T20:38:55Z",
+ "actualizado": "2026-12-29T03:29:53Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 136000,
-   "total_videos": 384,
+   "total_videos": 385,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "y8KMg9Zn27E",
+     "titulo": "Los Linchamientos en México Son Peores de lo que Pensé",
+     "publicado": "2026-12-28T23:07:48Z",
+     "segundos": 2506,
+     "miniatura": "https://i.ytimg.com/vi/y8KMg9Zn27E/hqdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "ELQzc6KSaBw",
      "titulo": "Debemos Detener a Estos Streamers Ridículos",
@@ -83,14 +91,6 @@ window.DATOS = {
      "segundos": 2362,
      "miniatura": "https://i.ytimg.com/vi/_KtCNrWAkMQ/maxresdefault.jpg",
      "canal": "danx"
-    },
-    {
-     "id": "FLvc-r5b0c0",
-     "titulo": "El Real Problema de los Otakus *reacción xDanx*",
-     "publicado": "2026-12-24T23:29:59Z",
-     "segundos": 1658,
-     "miniatura": "https://i.ytimg.com/vi/FLvc-r5b0c0/maxresdefault.jpg",
-     "canal": "danx"
     }
    ]
   },
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8530,
+   "suscriptores": 8540,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -165,6 +165,15 @@ window.DATOS = {
  ],
  "rotacion": [
   {
+   "id": "y8KMg9Zn27E",
+   "titulo": "Los Linchamientos en México Son Peores de lo que Pensé",
+   "publicado": "2026-12-28T23:07:48Z",
+   "segundos": 2506,
+   "miniatura": "https://i.ytimg.com/vi/y8KMg9Zn27E/hqdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
+  {
    "id": "ELQzc6KSaBw",
    "titulo": "Debemos Detener a Estos Streamers Ridículos",
    "publicado": "2026-12-27T23:00:37Z",
@@ -206,15 +215,6 @@ window.DATOS = {
    "publicado": "2026-12-23T23:12:26Z",
    "segundos": 2004,
    "miniatura": "https://i.ytimg.com/vi/WBCUVsCgesg/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "gugugK63D4U",
-   "titulo": "El Real Problema de la Invasión Flaite en Chile",
-   "publicado": "2026-12-22T00:52:58Z",
-   "segundos": 1593,
-   "miniatura": "https://i.ytimg.com/vi/gugugK63D4U/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
