@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-29T19:41:45Z",
+ "actualizado": "2026-12-30T01:13:23Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 136000,
-   "total_videos": 385,
+   "total_videos": 386,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "oBi1KOg8qXc",
+     "titulo": "La Merecida Caída de Quackity",
+     "publicado": "2026-12-30T00:54:49Z",
+     "segundos": 2636,
+     "miniatura": "https://i.ytimg.com/vi/oBi1KOg8qXc/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "y8KMg9Zn27E",
      "titulo": "Los Linchamientos en México Son Peores de lo que Pensé",
@@ -82,14 +90,6 @@ window.DATOS = {
      "publicado": "2026-12-26T22:44:10Z",
      "segundos": 1302,
      "miniatura": "https://i.ytimg.com/vi/J03HFn2maU4/maxresdefault.jpg",
-     "canal": "danx"
-    },
-    {
-     "id": "_KtCNrWAkMQ",
-     "titulo": "Los Crímenes Más Oscuros de Chile Son Peores de lo que Pensé",
-     "publicado": "2026-12-25T23:31:40Z",
-     "segundos": 2362,
-     "miniatura": "https://i.ytimg.com/vi/_KtCNrWAkMQ/maxresdefault.jpg",
      "canal": "danx"
     }
    ]
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 5220,
+   "suscriptores": 5230,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "oBi1KOg8qXc",
+   "titulo": "La Merecida Caída de Quackity",
+   "publicado": "2026-12-30T00:54:49Z",
+   "segundos": 2636,
+   "miniatura": "https://i.ytimg.com/vi/oBi1KOg8qXc/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "y8KMg9Zn27E",
    "titulo": "Los Linchamientos en México Son Peores de lo que Pensé",
