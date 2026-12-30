@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-30T08:21:02Z",
+ "actualizado": "2026-12-30T22:19:53Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -10,7 +10,7 @@ window.DATOS = {
    "descripcion": "Se supone que este es un canal \"\"Gracioso\"\"",
    "foto": "https://yt3.ggpht.com/ytc/AIdro_lUzYRkp9_RYmx2aLvmCuGtYfHqPM1HpNuud_M5dl_JXGM=s800-c-k-c0x00ffffff-no-rj",
    "banner": "https://yt3.googleusercontent.com/0nkxkVC4R9FHloHovqVUyfj5G9TP-YZ2u6UIyqrZdl8cSzL2_WNIpDQupRHttI1Wd8Gw3CdcAKE=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
-   "suscriptores": 650000,
+   "suscriptores": 651000,
    "total_videos": 262,
    "url": "https://www.youtube.com/@xdanx1",
    "ultimos": [
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8560,
+   "suscriptores": 8570,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
