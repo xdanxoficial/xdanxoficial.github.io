@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-31T18:01:02Z",
+ "actualizado": "2026-12-31T23:49:39Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 5250,
+   "suscriptores": 5260,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -206,15 +206,6 @@ window.DATOS = {
    "publicado": "2026-12-25T23:31:40Z",
    "segundos": 2362,
    "miniatura": "https://i.ytimg.com/vi/_KtCNrWAkMQ/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "FLvc-r5b0c0",
-   "titulo": "El Real Problema de los Otakus *reacción xDanx*",
-   "publicado": "2026-12-24T23:29:59Z",
-   "segundos": 1658,
-   "miniatura": "https://i.ytimg.com/vi/FLvc-r5b0c0/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
