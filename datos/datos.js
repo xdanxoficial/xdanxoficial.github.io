@@ -1,6 +1,6 @@
 /* Lo escribe scripts/actualizar.py. No editar a mano. */
 window.DATOS = {
- "actualizado": "2027-01-01T14:38:45Z",
+ "actualizado": "2027-01-02T02:27:52Z",
  "canales": [
   {
    "clave": "xdanx",
@@ -57,9 +57,17 @@ window.DATOS = {
    "foto": "https://yt3.ggpht.com/G8JzDzNjFiwLmBuRi3GDgC9JOcF-H-NYuTOnR04XJL5wT9O3lIURUlTL6zLJADKsWgdfBtKX=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
    "suscriptores": 136000,
-   "total_videos": 386,
+   "total_videos": 387,
    "url": "https://www.youtube.com/@danxof",
    "ultimos": [
+    {
+     "id": "h2YS3pgHMMI",
+     "titulo": "Robando en Tienda de ropa *reacción al nuevo Rey de las Bromas de El Jovas*",
+     "publicado": "2027-01-01T23:31:42Z",
+     "segundos": 2022,
+     "miniatura": "https://i.ytimg.com/vi/h2YS3pgHMMI/maxresdefault.jpg",
+     "canal": "danx"
+    },
     {
      "id": "oBi1KOg8qXc",
      "titulo": "La Merecida Caída de Quackity",
@@ -83,14 +91,6 @@ window.DATOS = {
      "segundos": 1798,
      "miniatura": "https://i.ytimg.com/vi/ELQzc6KSaBw/maxresdefault.jpg",
      "canal": "danx"
-    },
-    {
-     "id": "J03HFn2maU4",
-     "titulo": "¿Por Qué Ahora Todos Odian a Fernanfloo?",
-     "publicado": "2026-12-26T22:44:10Z",
-     "segundos": 1302,
-     "miniatura": "https://i.ytimg.com/vi/J03HFn2maU4/maxresdefault.jpg",
-     "canal": "danx"
     }
    ]
   },
@@ -102,7 +102,7 @@ window.DATOS = {
    "descripcion": "Gameplays editados de xDanx de gran variedad de video juegos distintos",
    "foto": "https://yt3.ggpht.com/uIa-WrREAx3OzbO35C8Sq0G9AiyhTDV63g2rWDYTDeqnKah3TVOFRjKcjgEJOp3GJ5KOA30Nfg=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 8600,
+   "suscriptores": 8610,
    "total_videos": 15,
    "url": "https://www.youtube.com/@xdanxgameplays",
    "ultimos": [
@@ -148,7 +148,7 @@ window.DATOS = {
    "descripcion": "",
    "foto": "https://yt3.ggpht.com/zk5RUuTmcrwaZRuT2r2OjhwhT_j_Uj2_If-1v34j6Gs46HOPkfLC_3NRamZQbX_1pMgSJA9GYJw=s800-c-k-c0x00ffffff-no-rj",
    "banner": "",
-   "suscriptores": 5270,
+   "suscriptores": 5280,
    "total_videos": 1,
    "url": "https://www.youtube.com/@xDanxVlogs",
    "ultimos": [
@@ -164,6 +164,15 @@ window.DATOS = {
   }
  ],
  "rotacion": [
+  {
+   "id": "h2YS3pgHMMI",
+   "titulo": "Robando en Tienda de ropa *reacción al nuevo Rey de las Bromas de El Jovas*",
+   "publicado": "2027-01-01T23:31:42Z",
+   "segundos": 2022,
+   "miniatura": "https://i.ytimg.com/vi/h2YS3pgHMMI/maxresdefault.jpg",
+   "canal": "danx",
+   "esta_semana": true
+  },
   {
    "id": "oBi1KOg8qXc",
    "titulo": "La Merecida Caída de Quackity",
@@ -197,15 +206,6 @@ window.DATOS = {
    "publicado": "2026-12-26T22:44:10Z",
    "segundos": 1302,
    "miniatura": "https://i.ytimg.com/vi/J03HFn2maU4/maxresdefault.jpg",
-   "canal": "danx",
-   "esta_semana": true
-  },
-  {
-   "id": "_KtCNrWAkMQ",
-   "titulo": "Los Crímenes Más Oscuros de Chile Son Peores de lo que Pensé",
-   "publicado": "2026-12-25T23:31:40Z",
-   "segundos": 2362,
-   "miniatura": "https://i.ytimg.com/vi/_KtCNrWAkMQ/maxresdefault.jpg",
    "canal": "danx",
    "esta_semana": true
   }
